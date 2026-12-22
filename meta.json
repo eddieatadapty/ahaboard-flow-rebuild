@@ -1,0 +1,85 @@
+{
+ "flows": [
+  {
+   "channel": "Meta",
+   "term": "Physics students",
+   "headline": "Stuck on physics? Watch it drawn out.",
+   "paywall_opens_on": "Annual, after the bridge problem is drawn",
+   "note": "asks “What should we draw first?” and keeps the finished board above the price"
+  },
+  {
+   "channel": "Meta",
+   "term": "請家教13年",
+   "headline": "A tutor who teaches until you get it",
+   "paywall_opens_on": "Quarterly, after they ask an animal cell a question",
+   "note": "asks “Who should teach you?”, Nora or Theo; the paywall is a Free or Plus table"
+  },
+  {
+   "channel": "Meta",
+   "term": "ADDICTED to studying",
+   "headline": "Don’t reread your notes. Get quizzed on them.",
+   "paywall_opens_on": "The plan that fits the exam date, after one quiz question",
+   "note": "asks “When’s your next exam?”: this week = weekly, later this term = quarterly, no date = annual"
+  }
+ ],
+ "prices": {
+  "weekly": "$14.99",
+  "quarterly": "$78.00",
+  "annual": "$163.99",
+  "annual_per_week": "$3.15",
+  "quarterly_per_week": "$6.00",
+  "trial": "none; 30 free minutes, no card (ahaboard.ai/pricing)",
+  "tw": {
+   "weekly": "NT$199",
+   "quarterly": "NT$990",
+   "annual": "NT$2,090"
+  },
+  "source": "US and Taiwan App Store listings, In-App Purchases, 22 December 2026"
+ },
+ "today": {
+  "text": "all ten Meta ads go to ahaboard.ai, one page with a blank topic box, and none opens the App Store",
+  "source": "ads and ahaboard.ai; no recording of the app"
+ },
+ "asks": [
+  "What should we draw first?",
+  "Who should teach you?",
+  "When’s your next exam?"
+ ],
+ "paywall": {
+  "headline": "Every forces problem, drawn out like this",
+  "uses_answers": true
+ },
+ "rebuild": "each ad opens the app on its own promise: one question, something that works before the price, and a paywall that shows what they came for",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Draw one board before the price",
+   "screen": "First win",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "Say on the paywall what they came for",
+   "screen": "Paywall",
+   "outcome": "CR +10–15%"
+  },
+  {
+   "n": 3,
+   "title": "Open the app on the ad’s own words",
+   "screen": "Arrive",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 4,
+   "title": "Let the answer choose the plan",
+   "screen": "Paywall",
+   "outcome": "ARPU +10–15%"
+  },
+  {
+   "n": 5,
+   "title": "Ask one question the ad already raised",
+   "screen": "One question",
+   "outcome": "CR +5–10%"
+  }
+ ]
+}
